@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Jarvis AI</string>
+    <string name="brand_subtitle_en">NEURAL VOICE INTERFACE</string>
+    <string name="brand_subtitle_hi">न्यूरल वॉयस इंटरफ़ेस</string>
+    <string name="cd_open_history">Open conversation history</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_voice_input">Voice input microphone</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_speak_message">Read message aloud</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_delete_session">Delete conversation</string>
+    <string name="cd_close_panel">Close panel</string>
+    <string name="cd_jarvis_core">Jarvis AI Core status visualizer</string>
+    <string name="cd_backdrop">Futuristic HUD backdrop</string>
+    <string name="firebase_notice_en">AI features require Firebase. Showing clearly labeled sample responses.</string>
+    <string name="firebase_notice_hi">AI सुविधाओं के लिए Firebase आवश्यक है। अभी नमूना उत्तर दिखाए जा रहे हैं।</string>
+    <string name="badge_sample_en">SAMPLE</string>
+    <string name="badge_sample_hi">नमूना</string>
+    <string name="cd_open_memory">Open saved memories</string>
+    <string name="cd_delete_memory">Delete saved memory</string>
+    <string name="cd_start_live">Start live two-way voice conversation</string>
+    <string name="cd_end_live">End live voice conversation</string>
+    <string name="bg_voice_channel_name">Active Live Voice</string>
+    <string name="bg_voice_channel_desc">Shown while you keep a live voice session active in the background.</string>
+    <string name="bg_voice_notif_title">%1$s Live Voice Active</string>
+    <string name="bg_voice_notif_body">Status: %1$s — Tap Stop anytime to turn off the microphone.</string>
+    <string name="bg_voice_action_stop">Stop</string>
+    <string name="cd_preview_voice">Preview voice sample</string>
+    <string name="cd_open_source">Open source link in browser</string>
+</resources>
