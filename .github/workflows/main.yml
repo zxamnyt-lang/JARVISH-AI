@@ -28,11 +28,11 @@ jobs:
         run: |
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
-            ./gradlew assembleDebug
+           ./gradlew :app:assembleDebug
           else
             sudo apt-get update
             sudo apt-get install -y gradle
-            gradle assembleDebug
+            gradle :app:assembleDebug
           fi
 
       - name: Upload APK
