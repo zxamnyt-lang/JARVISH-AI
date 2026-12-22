@@ -22,7 +22,7 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: uses: android-actions/setup-android@v4
+        uses: android-actions/setup-android@v4
 
       - name: Build APK
         run: |
